@@ -18,10 +18,10 @@ use RuntimeException;
 /**
  * A class to describe an entity
  *
- * @author Florent Hazard <contact@sowapps.com>
- *
  * This class uses a Yaml configuration file to describe the entity.
  * Thus, you can easily update your database using dev_entities module, and it validates the input data for you.
+ *
+ * @author Florent Hazard <contact@sowapps.com>
  */
 class EntityDescriptor {
 	
