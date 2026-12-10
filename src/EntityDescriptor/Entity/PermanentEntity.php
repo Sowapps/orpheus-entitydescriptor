@@ -1097,7 +1097,7 @@ abstract class PermanentEntity {
 		return $operation;
 	}
 	
-	public static function testUserInput(array $input, ?array $fields = null, PermanentEntity $ref = null, int &$errCount = 0, bool $ignoreRequired = false): Validation {
+	public static function testUserInput(array $input, ?array $fields = null, ?PermanentEntity $ref = null, int &$errCount = 0, bool $ignoreRequired = false): Validation {
 		$validation = new Validation();
 		$data = static::validateInput($validation, $input, $fields, $ref, $ignoreRequired);
 		if( $errCount ) {

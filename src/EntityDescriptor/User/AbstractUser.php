@@ -246,7 +246,7 @@ abstract class AbstractUser extends PermanentEntity {
 	 * @return boolean True if this user can do this $action
 	 * @throws UnknownKeyException
 	 */
-	public static function loggedCanDo(string $action, AbstractUser $object = null): bool {
+	public static function loggedCanDo(string $action, ?AbstractUser $object = null): bool {
 		$user = static::getActiveUser();
 		
 		return $user && $user->canDo($action, $object);
@@ -289,7 +289,7 @@ abstract class AbstractUser extends PermanentEntity {
 	 * @param \Orpheus\EntityDescriptor\Entity\PermanentEntity|string $object The referenced object (update only). Default value is null.
 	 * @throws UserException
 	 */
-	public static function verifyConflicts(array $data, PermanentEntity|string $object = null): void {
+	public static function verifyConflicts(array $data, PermanentEntity|string|null $object = null): void {
 		if( empty($data['email']) ) {
 			return;//Nothing to check. Email is mandatory.
 		}
