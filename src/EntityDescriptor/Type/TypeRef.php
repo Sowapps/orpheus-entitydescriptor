@@ -12,6 +12,7 @@ use Orpheus\EntityDescriptor\Exception\InvalidTypeFormat;
 
 /**
  * Entity Type Ref class
+ * @package orpheus-entitydescriptor
  */
 class TypeRef extends TypeNatural {
 	

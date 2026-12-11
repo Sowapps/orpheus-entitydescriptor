@@ -7,6 +7,7 @@ namespace Orpheus\EntityDescriptor\Type;
 
 /**
  * Entity Type Natural class
+ * @package orpheus-entitydescriptor
  */
 class TypeNatural extends TypeInteger {
 	

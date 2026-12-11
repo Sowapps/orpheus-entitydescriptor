@@ -12,6 +12,7 @@ use Orpheus\EntityDescriptor\Exception\InvalidTypeFormat;
 
 /**
  * Entity Type Time class
+ * @package orpheus-entitydescriptor
  */
 class TypeTime extends TypeString {
 	

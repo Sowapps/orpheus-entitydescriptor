@@ -12,6 +12,7 @@ use Serializable;
 
 /**
  * Entity Type Object class
+ * @package orpheus-entitydescriptor
  */
 class TypeObject extends TypeString {
 	

@@ -13,6 +13,7 @@ use Orpheus\Publisher\Exception\InvalidFieldException;
  * 
  * @author Florent Hazard <contact@sowapps.com>
  *
+ * @package orpheus-entitydescriptor
  */
 class LangGenerator {
 	

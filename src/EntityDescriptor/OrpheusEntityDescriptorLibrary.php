@@ -33,6 +33,7 @@ use Orpheus\EntityDescriptor\Type\TypeUrl;
 use Orpheus\EntityDescriptor\User\AbstractUser;
 use Orpheus\InputController\HttpController\HttpRoute;
 
+/** @package orpheus-entitydescriptor */
 class OrpheusEntityDescriptorLibrary extends AbstractOrpheusLibrary {
 	
 	public function configure(): void {

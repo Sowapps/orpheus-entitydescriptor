@@ -15,6 +15,7 @@ use stdClass;
  *
  * @author Florent Hazard <contact@sowapps.com>
  *
+ * @package orpheus-entitydescriptor
  */
 abstract class AbstractTypeDescriptor {
 	

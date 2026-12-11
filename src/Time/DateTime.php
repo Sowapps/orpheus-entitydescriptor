@@ -10,6 +10,7 @@ use DateTimeZone;
 use Exception;
 use JsonSerializable;
 
+/** @package orpheus-entitydescriptor */
 class DateTime extends VanillaDateTime implements JsonSerializable {
 	
 	/**

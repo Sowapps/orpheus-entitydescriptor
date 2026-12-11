@@ -12,6 +12,7 @@ use Orpheus\EntityDescriptor\Exception\InvalidTypeFormat;
 
 /**
  * Entity Type Boolean class
+ * @package orpheus-entitydescriptor
  */
 class TypeBoolean extends TypeInteger {
 	

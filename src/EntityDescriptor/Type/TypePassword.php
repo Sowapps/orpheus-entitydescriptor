@@ -12,6 +12,7 @@ use Orpheus\EntityDescriptor\Exception\InvalidTypeFormat;
 
 /**
  * Entity Type Password class
+ * @package orpheus-entitydescriptor
  */
 class TypePassword extends TypeString {
 	

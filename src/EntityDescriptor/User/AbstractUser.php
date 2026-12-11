@@ -16,6 +16,7 @@ use Orpheus\Service\SecurityService;
  * But a user can be a Facebook user or a Site user for example.
  *
  * Require core plugin
+ * @package orpheus-entitydescriptor
  */
 abstract class AbstractUser extends PermanentEntity {
 	

@@ -22,6 +22,7 @@ use RuntimeException;
  * Thus, you can easily update your database using dev_entities module, and it validates the input data for you.
  *
  * @author Florent Hazard <contact@sowapps.com>
+ * @package orpheus-entitydescriptor
  */
 class EntityDescriptor {
 	

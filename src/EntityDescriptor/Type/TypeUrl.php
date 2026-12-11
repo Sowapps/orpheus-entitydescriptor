@@ -12,6 +12,7 @@ use Orpheus\EntityDescriptor\Exception\InvalidTypeFormat;
 
 /**
  * Entity Type URL class
+ * @package orpheus-entitydescriptor
  */
 class TypeUrl extends TypeString {
 	

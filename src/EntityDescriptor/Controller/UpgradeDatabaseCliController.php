@@ -13,6 +13,7 @@ use Orpheus\InputController\CliController\CliRequest;
 use Orpheus\InputController\CliController\CliResponse;
 use Orpheus\SqlAdapter\AbstractSqlAdapter;
 
+/** @package orpheus-entitydescriptor */
 class UpgradeDatabaseCliController extends CliController {
 	
 	/**

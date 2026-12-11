@@ -7,6 +7,7 @@ namespace Orpheus\Time;
 
 use Exception;
 
+/** @package orpheus-entitydescriptor */
 class Date extends DateTime {
 	
 	/**

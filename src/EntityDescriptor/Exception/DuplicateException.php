@@ -8,6 +8,7 @@ namespace Orpheus\EntityDescriptor\Exception;
 use Orpheus\EntityDescriptor\Entity\PermanentEntity;
 use Orpheus\Exception\UserException;
 
+/** @package orpheus-entitydescriptor */
 class DuplicateException extends UserException {
 	
 	private PermanentEntity $duplicate;

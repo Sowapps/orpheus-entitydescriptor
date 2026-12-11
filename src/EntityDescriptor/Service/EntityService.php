@@ -11,6 +11,7 @@ use RuntimeException;
 
 /**
  * One entity service
+ * @package orpheus-entitydescriptor
  */
 class EntityService {
 	

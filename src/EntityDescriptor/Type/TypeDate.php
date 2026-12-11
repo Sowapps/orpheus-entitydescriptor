@@ -15,6 +15,7 @@ use Orpheus\Time\Date;
 
 /**
  * Entity Type Date class
+ * @package orpheus-entitydescriptor
  */
 class TypeDate extends AbstractTypeDescriptor {
 	

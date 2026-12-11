@@ -12,6 +12,7 @@ use Orpheus\EntityDescriptor\Exception\InvalidTypeFormat;
 
 /**
  * Entity Type Email class
+ * @package orpheus-entitydescriptor
  */
 class TypeEmail extends TypeString {
 	

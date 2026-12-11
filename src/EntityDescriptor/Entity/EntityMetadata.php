@@ -7,6 +7,7 @@ namespace Orpheus\EntityDescriptor\Entity;
 
 use Orpheus\SqlAdapter\AbstractSqlAdapter;
 
+/** @package orpheus-entitydescriptor */
 class EntityMetadata {
 	
 	protected EntityDescriptor $descriptor;

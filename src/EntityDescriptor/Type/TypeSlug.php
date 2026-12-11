@@ -13,6 +13,7 @@ use Orpheus\Publisher\SlugGenerator;
 
 /**
  * Entity Type Slug class
+ * @package orpheus-entitydescriptor
  */
 class TypeSlug extends TypeString {
 	

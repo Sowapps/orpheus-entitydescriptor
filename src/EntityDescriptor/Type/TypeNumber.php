@@ -12,6 +12,7 @@ use Orpheus\EntityDescriptor\Exception\InvalidTypeFormat;
 
 /**
  * Entity Type Number class
+ * @package orpheus-entitydescriptor
  */
 class TypeNumber extends AbstractTypeDescriptor {
 	// Format number([max=2147483647 [, min=-2147483648 [, decimals=0]]])

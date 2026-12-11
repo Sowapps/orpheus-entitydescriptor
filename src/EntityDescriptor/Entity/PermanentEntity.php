@@ -32,6 +32,7 @@ use RuntimeException;
  * The permanent entity class
  *
  * A permanent entity class with EntityDescriptor's features.
+ * @package orpheus-entitydescriptor
  */
 abstract class PermanentEntity {
 	

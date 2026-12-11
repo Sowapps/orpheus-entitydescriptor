@@ -7,6 +7,7 @@ namespace Orpheus\EntityDescriptor\Type;
 
 /**
  * Entity Type Double class
+ * @package orpheus-entitydescriptor
  */
 class TypeDouble extends TypeFloat {
 	

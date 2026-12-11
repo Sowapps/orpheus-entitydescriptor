@@ -12,6 +12,7 @@ use Orpheus\EntityDescriptor\Exception\InvalidTypeFormat;
 
 /**
  * Entity Type State class
+ * @package orpheus-entitydescriptor
  */
 class TypeState extends TypeEnum {
 	

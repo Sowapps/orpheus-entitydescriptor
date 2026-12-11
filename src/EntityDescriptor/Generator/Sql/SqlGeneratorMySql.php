@@ -21,6 +21,7 @@ use Orpheus\SqlAdapter\Exception\SqlException;
  * The SqlGeneratorMySql class
  *
  * Use this class to generate entity's table SQL queries and check changes in structure
+ * @package orpheus-entitydescriptor
  */
 class SqlGeneratorMySql implements SqlGenerator {
 	

@@ -7,6 +7,7 @@ namespace Orpheus\EntityDescriptor\Type;
 
 /**
  * Entity Type Float class
+ * @package orpheus-entitydescriptor
  */
 class TypeFloat extends TypeNumber {
 	

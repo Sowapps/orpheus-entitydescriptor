@@ -7,6 +7,7 @@ namespace Orpheus\EntityDescriptor\Type;
 
 /**
  * Entity Type Postal Code class
+ * @package orpheus-entitydescriptor
  */
 class TypePostalCode extends TypeInteger {
 	

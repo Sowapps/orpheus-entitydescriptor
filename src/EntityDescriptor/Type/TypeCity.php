@@ -10,6 +10,7 @@ use Orpheus\EntityDescriptor\Entity\AbstractTypeDescriptor;
 
 /**
  * Entity Type City class
+ * @package orpheus-entitydescriptor
  */
 class TypeCity extends TypeString {
 	

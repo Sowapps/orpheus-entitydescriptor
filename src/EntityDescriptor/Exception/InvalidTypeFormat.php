@@ -7,6 +7,7 @@ namespace Orpheus\EntityDescriptor\Exception;
 
 use Exception;
 
+/** @package orpheus-entitydescriptor */
 class InvalidTypeFormat extends Exception {
 	
 }

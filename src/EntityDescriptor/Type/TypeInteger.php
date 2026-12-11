@@ -10,6 +10,7 @@ use Orpheus\EntityDescriptor\Entity\FieldDescriptor;
 
 /**
  * Entity Type Integer class
+ * @package orpheus-entitydescriptor
  */
 class TypeInteger extends TypeNumber {
 	

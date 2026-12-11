@@ -12,6 +12,7 @@ use Orpheus\EntityDescriptor\Exception\InvalidTypeFormat;
 
 /**
  * Entity Type IP class
+ * @package orpheus-entitydescriptor
  */
 class TypeIpAddress extends TypeString {
 	

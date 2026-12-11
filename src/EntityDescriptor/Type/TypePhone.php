@@ -13,6 +13,7 @@ use Orpheus\EntityDescriptor\Exception\InvalidTypeFormat;
 /**
  * Entity Type Phone class
  * @warning Require redesign, only handling french phone numbers
+ * @package orpheus-entitydescriptor
  */
 class TypePhone extends TypeString {
 	
